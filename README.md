@@ -6,7 +6,7 @@
 ## An Aspiring Data Engineer 👨‍💻
 ## A Machine Learning Enthusiast 👨‍💻
 
-[![](https://img.shields.io/badge/LinkedIn-AliImranAdil-blue)](https://www.linkedin.com/in/%E2%9C%A8ali-imran-adil-b89195322/)
+[![](https://img.shields.io/badge/LinkedIn-AliImranAdil-blue)](https://www.linkedin.com/in/ali-imran-adil-b89195322/)
 [![](https://img.shields.io/badge/Gmail-aliimranadil2%40gmail.com-red)](mailto:aliimranadil2@gmail.com)
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Open-source contributions
