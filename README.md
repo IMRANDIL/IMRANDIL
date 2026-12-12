@@ -11,6 +11,7 @@
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> Open-source contributions
 
+- **GitLab Runner** · [Classify secret-provider transport errors as external dependency failures (!8036)](https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8036)
 - **Diesel** · [Wait for PostgreSQL query completion in async `get_result` (#5486)](https://github.com/diesel-rs/diesel/pull/5486)
 - **Grafana Infinity** · [Fix repeated offsets in POST form pagination (#1858)](https://github.com/grafana/grafana-infinity-datasource/pull/1858)
 - **Netdata** · [Support wildcard active job numbers in the IBM i collector (#25261)](https://github.com/netdata/netdata/pull/25261)
